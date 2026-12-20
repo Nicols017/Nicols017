@@ -34,7 +34,7 @@ Busco estágio ou vaga júnior em desenvolvimento, com a finalidade de aplicar m
 ## No momento
 
 - Curso bacharelado em Sistemas de Informação na Estácio
-- Estudo Python pelo Boot.dev e em projetos de prática pessoal
+- Estudo Python pelo DevMedia e em projetos de prática pessoal
 - Busco minha primeira oportunidade como desenvolvedor júnior ou estagiário
 - Tenho interesse em desenvolvimento back-end e infraestrutura de TI
 - Fortaleço meus fundamentos em lógica de programação, Git e banco de dados
@@ -76,7 +76,7 @@ Busco estágio ou vaga júnior em desenvolvimento, com a finalidade de aplicar m
 - Cisco — Conceitos Básicos de Redes
 - Intelbras — Wi-Fi
 - Acronis — Introduction to Cyber Protect Cloud
-- Boot.dev — Backend Developer Path, Python · em andamento
+- DevMedia — curso de Python pela DevMedia · em andamento
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
