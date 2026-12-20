@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Serra, ES | Python iniciante | Técnico em Informática pelo IFES
+  Serra, ES | Técnico em Informática pelo IFES
 </p>
 
 ## Sobre mim
@@ -20,17 +20,6 @@ Atuo como Técnico de Suporte de TI Nível 1 na Pense Rede, realizando manutenç
 - Estudo Python pelo Boot.dev e em projetos de prática pessoal
 - Busco minha primeira oportunidade como desenvolvedor júnior ou estagiário
 - Tenho interesse em desenvolvimento back-end e infraestrutura de TI
-
-## Tecnologias em aprendizado
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</p>
-
-> Python é meu principal foco de estudo no momento. Ainda estou em fase inicial de aprendizado e construindo projetos práticos.
 
 ## Experiência
 
@@ -63,8 +52,4 @@ Atuo como Técnico de Suporte de TI Nível 1 na Pense Rede, realizando manutenç
   <a href="https://www.instagram.com/nicols_sant17">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nicols017&show_icons=true&theme=tokyonight&hide_title=true" alt="Estatísticas do GitHub">
 </p>
