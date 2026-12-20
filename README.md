@@ -1,16 +1,15 @@
-## Hi there 👋
+# Nicolas Santos da Silva
 
-<!--
-**Nicols017/Nicols017** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Sistemas de Informação | Técnico em Informática pelo IFES
 
-Here are some ideas to get you started:
+Sou formado no curso Técnico em Informática pelo IFES e atualmente curso o primeiro período de Sistemas de Informação. Estou construindo minha trajetória na área de tecnologia e, no momento, estudando Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## No momento
+
+- Aprendendo Python
+- Cursando Sistemas de Informação
+- Organizando meu GitHub e desenvolvendo minha experiência prática
+
+## Projetos
+
+Estou selecionando e desenvolvendo projetos para compartilhar aqui conforme avanço nos estudos. Em breve, vou destacar trabalhos que representem meu aprendizado e minha evolução.
