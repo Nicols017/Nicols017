@@ -27,6 +27,8 @@ Sou Técnico em Informática pelo IFES e atualmente curso Sistemas de Informaç�
 
 Atuo como Técnico de Suporte de TI Nível 1 na Pense Rede, realizando manutenção de equipamentos e atendimento técnico presencial e remoto. Estou iniciando minha trajetória em desenvolvimento de software, com foco em aprender Python e construir uma base sólida em programação e back-end.
 
+Busco estágio ou vaga júnior em desenvolvimento, com a finalidade de aplicar meus conhecimentos em suporte e infraestrutura enquanto evoluo como desenvolvedor.
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## No momento
@@ -35,6 +37,7 @@ Atuo como Técnico de Suporte de TI Nível 1 na Pense Rede, realizando manutenç
 - Estudo Python pelo Boot.dev e em projetos de prática pessoal
 - Busco minha primeira oportunidade como desenvolvedor júnior ou estagiário
 - Tenho interesse em desenvolvimento back-end e infraestrutura de TI
+- Fortaleço meus fundamentos em lógica de programação, Git e banco de dados
 
 **Tecnologia em aprendizado:** Python
 
@@ -46,15 +49,17 @@ Atuo como Técnico de Suporte de TI Nível 1 na Pense Rede, realizando manutenç
 
 **Pense Rede** — jan/2026 – atual
 
-- Manutenção de equipamentos
-- Atendimento técnico presencial e remoto
-- Visitas técnicas e suporte a redes e infraestrutura de TI
+- Realizo manutenção de equipamentos e atendimento técnico presencial e remoto
+- Auxilio clientes na identificação e resolução de problemas técnicos
+- Realizo visitas técnicas e apoio a redes e infraestrutura de TI
+- Desenvolvo experiência em diagnóstico, documentação e resolução de problemas
 
 ### Estagiário de Suporte de TI
 
 **Pense Rede** — out/2025 – dez/2025
 
-- Apoio ao atendimento técnico e à manutenção de equipamentos
+- Apoiei o atendimento técnico e a manutenção de equipamentos
+- Auxilie no diagnóstico de problemas técnicos em computadores e redes
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
