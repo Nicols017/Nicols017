@@ -59,7 +59,7 @@ Busco estágio ou vaga júnior em desenvolvimento, com a finalidade de aplicar m
 **Pense Rede** — out/2025 – dez/2025
 
 - Apoiei o atendimento técnico e a manutenção de equipamentos
-- Auxilie no diagnóstico de problemas técnicos em computadores e redes
+- Auxiliei no diagnóstico de problemas técnicos em computadores e redes
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
